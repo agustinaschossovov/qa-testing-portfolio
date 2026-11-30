@@ -1,12 +1,12 @@
 # QA Testing Portfolio - By Agustina Schossovov
 
 ## Introduction
-I am a **QA Analyst** with over **4+ years** of professional experience focused on ensuring the quality of web and mobile applications.
+I am a **QA Analyst** with **4+ years** of professional experience focused on ensuring the quality of web and mobile applications.
 
 > [!IMPORTANT]
 > This document is dynamic and will be updated over time to include additional testing types, demonstrating my adaptability to different project needs.
 >
-> Upcoming: E2E Tests and Automated tests. 
+> Upcoming: Automated E2E tests covering the full booking journey.
 
 ---
 
@@ -36,22 +36,21 @@ This project follows a modular documentation approach, organized by **User Story
 ```text
 /documentation
 │
-├── /bug-reports                # Detailed reports of identified defects
+├── requirement-analysis.md     # Assumed requirements & User Story Mapping
+├── user-story-mapping1.png     # User Story Mapping diagram
+├── Test-Summary-Report.md      # Overall execution metrics & final assessment
+│
+├── /bug-reports                # Detailed reports of identified defects (with evidence screenshots)
 │   ├── BUG-001-Authentication-Bypass.md
 │   ├── BUG-002-Returning-date-automatically-populated-by-Departing-date-selection.md
 │   ├── BUG-003-Residual-Load-More-Button.md
-│   ├── BUG-004-Pay-Now-is-Non-Functional.md
-│   └── evidence              # Screenshots and media for bug reproduction
+│   └── BUG-004-Pay-Now-button-Is-Non-Functional.md
 │
 └── /test-documentation         # Core testing artifacts
-    ├── /US01-user-login        # User Story Description, Acceptance Criteria & Test Cases for Authentication
-    ├── /US02-Select-Destination...  # User Story Description, Acceptance Criteria & Test Cases for Booking Flow
-    ├── /US03-Browse-and-Filter-Destinations  # User Story Description, Acceptance Criteria & Test Cases for Filtering
-    ├── /US04-Complete-Space-Travel-Checkout...  # User Story Description, Acceptance Criteria & Test Cases for Checkout
-    │
-    ├── Test-Summary-Report.md  # Overall execution metrics & final assessment
-    ├── requirement-analysis.md # Analysis of functional & non-functional requirements
-    └── user-story-mapping.md   # High-level overview of the user journey
+    ├── /US01-user-login                       # User Story Description, Acceptance Criteria & Test Cases for Authentication
+    ├── /US02-Select-Destination               # User Story Description, Acceptance Criteria & Test Cases for Booking Flow
+    ├── /US03-Browse-and-Filter-Destinations   # User Story Description, Acceptance Criteria & Test Cases for Filtering
+    └── /US04-Complete-Space-Travel-Checkout   # User Story Description, Acceptance Criteria & Test Cases for Checkout
 
 ```
 
@@ -61,12 +60,12 @@ For the **Space Advisor** project, I integrated my professional background with 
 
 ### Core Skills Applied:
 * **Requirement Analysis & Documentation:** I performed a deep dive into the site's logic to create **User Stories** and **Acceptance Criteria** from scratch, applying a **Shift-Left Testing** approach.
-* * **Execution & Defect Management:** I performed manual end-to-end execution, focusing on **Bug Reporting** and suggesting UX/UI improvements.
+* **Execution & Defect Management:** I manually executed functional test cases for each core user flow, focusing on **Bug Reporting** and suggesting UX/UI improvements.
 * **Traceability:** Maintained **Bidirectional Traceability** to ensure every requirement is covered by at least one test case.
 * **Test Design:** I designed comprehensive **Test Scenarios** using two complementary approaches:
     * **Formal Test Case Structure:** Used for granular, step-by-step technical validation and maximum coverage.
     * **BDD (Behavior Driven Development):** Applied specifically to core user journeys using **Gherkin syntax** (Given/When/Then) to demonstrate readiness for collaboration and future automation.(Only applied in TC01 and TC02 of US01)
-* **Test Design Techniques:** I designed comprehensive **Test Scenarios** using formal Black-Box techniques:
+* **Test Design Techniques:** I applied formal **Black-Box techniques**, summarized in the table below.
 
 ## Testing Techniques Summary
 
