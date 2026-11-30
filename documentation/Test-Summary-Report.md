@@ -1,13 +1,13 @@
 # Test Summary Report: Space Advisor Project
 
 **Identifier:** TSR_SpaceAdvisor_2026_001  
-**Project:** Space Advisor Booking System (E2E)  
+**Project:** Space Advisor Booking System  
 **Execution Date:** April 4, 2026  
 
 ---
 
 ## 1. Scope of Testing
-Testing activities covered the end-to-end flow of the Space Advisor application, including:
+Testing activities covered the core user flows of the Space Advisor application, including:
 * **US_01 (User Login):** Authentication and security.
 * **US_02 (Select Destination):** Navigation and initial landing.
 * **US_03 (Browse and Filter Destinations):** Filtering logic and price range validation.
