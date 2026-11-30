@@ -8,7 +8,8 @@ The following criteria define the mandatory requirements for a successful Checko
 ![state-transition](./us4-ac1.png)
  
 * **Session Persistence:** Verify that clicking 'BOOK' successfully captures the item's unique identifier and redirects to the **Checkout page** with the item in the session.
-* **UI Resilience:** * Verify layout stability on different screen sizes.
+* **UI Resilience:**
+    * Verify layout stability on different screen sizes.
     * Verify that clicking the card body (image/text) does nothing (read-only).
     * Verify that long titles or broken images do not break the card's design.
  
